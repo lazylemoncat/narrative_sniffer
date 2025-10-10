@@ -1,0 +1,13 @@
+{
+  "window_hours": 4,
+  "history_days": 7,
+  "min_authors": 3,
+  "total_mentions": 28832,
+  "unique_tokens_mentioned": 1786,
+  "new_events": 5473,
+  "hot_events": 1446,
+  "unique_new_tokens": 1786,
+  "unique_hot_tokens": 57,
+  "signals_emitted": 0,
+  "unique_signaled_tokens": 0
+}
